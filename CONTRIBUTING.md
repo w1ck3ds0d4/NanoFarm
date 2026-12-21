@@ -9,7 +9,7 @@ NanoFarm is a hobby project with one maintainer. Drive-by PRs are welcome but re
 - **Commit prefix**: every commit message starts with a `(type)` prefix. Lowercase type in parens, then a lowercase description. Examples: `(feat) add splitter generator`, `(fix) clamp dt to 1s in tick loop`, `(docs) explain offline cap`, `(refactor) extract storage adapter`, `(chore) bump vite to 6.x`, `(test) cover migrate from v1 to v2`.
 - **Small commits**. One logical change per commit. Do not bundle a refactor and a feature.
 - **Small PRs**. One feature or fix per PR. Match the granularity of recent PRs in this repo. Sequential merging is preferred: push one PR, get it merged, then push the next.
-- **No scope creep**. Features that are not on the roadmap need an issue + a yes from the maintainer before they ship.
+- **No scope creep**. Features that are not on the roadmap need an issue + a yes from WickIT before they ship.
 
 ## Branch naming
 
@@ -87,7 +87,7 @@ Open an issue with:
 
 ## Reporting security issues
 
-Do not open a public issue. Email `daniel.svs@outlook.com`. See [SECURITY.md](SECURITY.md) for the threat model and what counts as in scope.
+Do not open a public issue. Email `support@wickitlab.com`. See [SECURITY.md](SECURITY.md) for the threat model and what counts as in scope.
 
 ## License of contributions
 

@@ -75,7 +75,7 @@ There is no signing, no checksum, no integrity check that we will enforce. The o
 
 ## Vulnerability disclosure
 
-NanoFarm is a hobby project maintained by one person. If you find something that meaningfully affects users (for example, the extension reading or writing outside its own state, or the webview escaping its CSP), email the maintainer at `daniel.svs@outlook.com`. Please include:
+NanoFarm is a hobby project maintained by one person. If you find something that meaningfully affects users (for example, the extension reading or writing outside its own state, or the webview escaping its CSP), email WickIT at `support@wickitlab.com`. Please include:
 
 - A reproducer or minimum failing case.
 - Affected commit hash.
